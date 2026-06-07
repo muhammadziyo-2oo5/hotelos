@@ -1,0 +1,9 @@
+2026-06-06 17:37:36.714 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5080/ - null null
+2026-06-06 17:37:36.838 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5080/ - 404 0 null 124.0558ms
+2026-06-06 17:37:36.843 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5080/, Response status code: 404
+2026-06-06 17:37:39.274 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5080/ - null null
+2026-06-06 17:37:39.274 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5080/ - 404 0 null 0.459ms
+2026-06-06 17:37:39.275 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5080/, Response status code: 404
+2026-06-06 17:37:40.242 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5080/ - null null
+2026-06-06 17:37:40.243 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5080/ - 404 0 null 0.6416ms
+2026-06-06 17:37:40.243 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5080/, Response status code: 404

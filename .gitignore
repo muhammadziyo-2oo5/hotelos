@@ -1,0 +1,21 @@
+# Dotnet
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
