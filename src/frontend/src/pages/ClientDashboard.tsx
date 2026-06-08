@@ -31,6 +31,8 @@ const FOOD_MENU = [
 interface ClientBooking {
   id: string;
   guestId: string;
+  guestFullName: string;
+  roomTypeName: string;
   roomId: string | null;
   roomNumber: string;
   checkInDate: string;
@@ -501,16 +503,17 @@ const ClientDashboard: React.FC = () => {
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
-                          <h4 className="font-extrabold text-slate-200 text-sm">Room {booking.roomNumber}</h4>
+                          <h4 className="font-extrabold text-slate-200 text-sm">Room {booking.roomNumber} ({booking.roomTypeName})</h4>
                           <span className={`text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${getStatusBadgeClass(booking.status)}`}>
                             {booking.status === 'CheckedIn' ? 'Occupied (Band)' : booking.status}
                           </span>
                         </div>
                         <div className="grid grid-cols-2 gap-x-4 gap-y-1 mt-2 text-[10px] text-slate-400">
+                          <div>Guest Name: <strong className="text-slate-350">{booking.guestFullName}</strong></div>
+                          <div>Guests count: <strong className="text-slate-300">{booking.numberOfGuests}</strong></div>
                           <div>Check In: <strong className="text-slate-300">{new Date(booking.checkInDate).toLocaleDateString()}</strong></div>
                           <div>Check Out: <strong className="text-slate-300">{new Date(booking.checkOutDate).toLocaleDateString()}</strong></div>
-                          <div>Guests count: <strong className="text-slate-300">{booking.numberOfGuests}</strong></div>
-                          <div>Reserved at: <strong className="text-slate-300">{new Date(booking.createdAt).toLocaleDateString()}</strong></div>
+                          <div className="col-span-2">Reserved at: <strong className="text-slate-300">{new Date(booking.createdAt).toLocaleDateString()}</strong></div>
                         </div>
                         {booking.specialRequests && (
                           <div className="text-[10px] text-slate-500 mt-1 italic">

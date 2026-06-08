@@ -11228,3 +11228,1261 @@ FROM (
 ) AS s
 LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
 ORDER BY s."Id", s."Id0"
+2026-06-07 22:44:41.661 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:44:41.664 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:44:41.667 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:44:41.670 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:45:41.679 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:45:41.681 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:45:41.683 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:45:41.685 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:46:41.690 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:46:41.693 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:46:41.695 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:46:41.698 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:46:41.701 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:46:41.702 +05:00 [INF] Releasing reservation "3ca7e41b-16f1-4f4f-a90d-54f6fee9a659" for Guest "e4ad4528-17ae-430c-bf7b-5f1db12eed25" due to non-payment within 15 minutes.
+2026-06-07 22:46:41.713 +05:00 [INF] Executed DbCommand (11ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."CleanedAt", r."CreatedAt", r."CreatedBy", r."Description", r."Floor", r."HasElevatorAccess", r."IsActive", r."LastCleanedAt", r."MaxOccupancy", r."PricePerNight", r."RoomNumber", r."RoomTypeId", r."Status", r."UpdatedAt", r."UpdatedBy", r0."Id", r0."Amenities", r0."BasePrice", r0."CreatedAt", r0."Description", r0."MaxOccupancy", r0."Name", r0."UpdatedAt"
+FROM "Rooms" AS r
+INNER JOIN "RoomTypes" AS r0 ON r."RoomTypeId" = r0."Id"
+WHERE r."Id" = @id
+LIMIT 1
+2026-06-07 22:46:41.978 +05:00 [INF] Executed DbCommand (32ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = DateTime), @p3='?', @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime), @p9='?' (DbType = Guid), @p27='?' (DbType = Guid), @p10='?' (DbType = DateTime), @p11='?' (DbType = DateTime), @p12='?' (DbType = DateTime), @p13='?' (DbType = DateTime), @p14='?' (DbType = DateTime), @p15='?', @p16='?' (DbType = Guid), @p17='?' (DbType = Int32), @p18='?' (DbType = Boolean), @p19='?' (DbType = Int32), @p20='?' (DbType = Guid), @p21='?' (DbType = Int32), @p22='?', @p23='?' (DbType = Int32), @p24='?' (DbType = Decimal), @p25='?' (DbType = DateTime), @p26='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AuditLogs" ("Id", "Action", "CreatedAt", "EntityId", "EntityName", "IpAddress", "NewValues", "OldValues", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+UPDATE "Reservations" SET "ActualCheckIn" = @p10, "ActualCheckOut" = @p11, "CheckInDate" = @p12, "CheckOutDate" = @p13, "CreatedAt" = @p14, "CreatedBy" = @p15, "GuestId" = @p16, "NumberOfGuests" = @p17, "PreferElevatorAccess" = @p18, "PreferredFloor" = @p19, "RoomId" = @p20, "RoomType" = @p21, "SpecialRequests" = @p22, "Status" = @p23, "TotalAmount" = @p24, "UpdatedAt" = @p25, "UpdatedBy" = @p26
+WHERE "Id" = @p27;
+2026-06-07 22:46:42.001 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[@role='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."Email", u."FirstName", u."IsActive", u."LastName", u."PasswordHash", u."RefreshToken", u."RefreshTokenExpiry", u."Role", u."UpdatedAt", u."Username"
+FROM "Users" AS u
+WHERE u."Role" = @role
+2026-06-07 22:46:42.116 +05:00 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = DateTime), @p3='?', @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime), @p9='?' (DbType = Guid), @p10='?' (DbType = Guid), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?' (DbType = Int32), @p17='?' (DbType = DateTime), @p18='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AuditLogs" ("Id", "Action", "CreatedAt", "EntityId", "EntityName", "IpAddress", "NewValues", "OldValues", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+INSERT INTO "Notifications" ("Id", "CreatedAt", "IsRead", "Message", "ReadAt", "Title", "Type", "UpdatedAt", "UserId")
+VALUES (@p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18);
+2026-06-07 22:47:42.139 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:47:42.153 +05:00 [INF] Executed DbCommand (13ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:47:42.156 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:47:42.163 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:48:42.174 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:48:42.178 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:48:42.180 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:48:42.183 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:49:42.187 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:49:42.195 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:49:42.199 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:49:42.201 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:50:42.208 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:50:42.210 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:50:42.212 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:50:42.215 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:51:42.336 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:51:42.350 +05:00 [INF] Executed DbCommand (13ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:51:42.353 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:51:42.355 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:52:42.365 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:52:42.368 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:52:42.372 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:52:42.375 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:53:42.388 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:53:42.391 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:53:42.393 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:53:42.395 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:54:42.403 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:54:42.406 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:54:42.408 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:54:42.410 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:55:42.425 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:55:42.428 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:55:42.432 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:55:42.436 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:56:42.454 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:56:42.456 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:56:42.458 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:56:42.460 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:57:42.555 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:57:42.569 +05:00 [INF] Executed DbCommand (13ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:57:42.572 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:57:42.574 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:58:42.583 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:58:42.589 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:58:42.591 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:58:42.594 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:59:42.633 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 22:59:42.636 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:59:42.639 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 22:59:42.641 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:00:42.664 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:00:42.667 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:00:42.669 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:00:42.671 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:00:45.515 +05:00 [INF] Executed endpoint '/hubs/notifications'
+2026-06-07 23:00:45.515 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5080/hubs/notifications?id=DhyGt1pp7-o8ASPzojxt0w&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzYzMzExMi1lZTk2LTRjM2YtYjMyMi0yMGEwZjM5YTYzM2EiLCJuYW1laWQiOiJkMzYzMzExMi1lZTk2LTRjM2YtYjMyMi0yMGEwZjM5YTYzM2EiLCJ1bmlxdWVfbmFtZSI6ImFkbWluIiwiZW1haWwiOiJhZG1pbkBob3RlbG9zLmNvbSIsInJvbGUiOiJBZG1pbmlzdHJhdG9yIiwiRmlyc3ROYW1lIjoiU3lzdGVtIiwiTGFzdE5hbWUiOiJBZG1pbmlzdHJhdG9yIiwibmJmIjoxNzgwODUzMTMyLCJleHAiOjE3ODA4NjAzMzIsImlhdCI6MTc4MDg1MzEzMiwiaXNzIjoiSG90ZWxPUyIsImF1ZCI6IkhvdGVsT1MtQ2xpZW50cyJ9.8V1aVOIoruhpAGUpev_Yd4Wjh12CcM5BiQNrKZ5MIeQ - 101 null null 1297373.3714ms
+2026-06-07 23:01:42.681 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:01:42.684 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:01:42.687 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:01:42.690 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:02:42.698 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:02:42.701 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:02:42.703 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:02:42.705 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:03:42.778 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:03:42.791 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:03:42.794 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:03:42.796 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:04:42.809 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:04:42.812 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:04:42.814 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:04:42.816 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:05:42.839 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:05:42.842 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:05:42.844 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:05:42.846 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:06:42.871 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:06:42.874 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:06:42.876 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:06:42.877 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:07:42.909 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:07:42.915 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:07:42.917 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:07:42.919 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:08:42.954 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:08:42.960 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:08:42.961 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:08:42.963 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:09:42.993 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:09:42.996 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:09:42.999 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:09:43.001 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:10:43.009 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:10:43.011 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:10:43.013 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:10:43.015 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:11:43.049 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:11:43.051 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:11:43.053 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:11:43.054 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:12:43.089 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:12:43.092 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:12:43.094 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:12:43.097 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:13:43.109 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:13:43.115 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:13:43.117 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:13:43.119 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:14:43.220 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:14:43.232 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:14:43.234 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:14:43.236 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:15:43.254 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:15:43.257 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:15:43.259 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:15:43.261 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:35:31.800 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:35:31.803 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:35:31.805 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:35:31.807 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:36:31.823 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT r."Id", r."ActualCheckIn", r."ActualCheckOut", r."CheckInDate", r."CheckOutDate", r."CreatedAt", r."CreatedBy", r."GuestId", r."NumberOfGuests", r."PreferElevatorAccess", r."PreferredFloor", r."RoomId", r."RoomType", r."SpecialRequests", r."Status", r."TotalAmount", r."UpdatedAt", r."UpdatedBy"
+FROM "Reservations" AS r
+2026-06-07 23:36:31.826 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:36:31.830 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"
+2026-06-07 23:36:31.833 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@reservationId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", s."CreatedAt", s."CreatedBy", s."DiscountAmount", s."FinalAmount", s."GuestId", s."IsPaid", s."Notes", s."ReservationId", s."TaxAmount", s."TotalAmount", s."UpdatedAt", s."UpdatedBy", s."Id0", s."Address", s."City", s."Country", s."CreatedAt0", s."CreatedBy0", s."DateOfBirth", s."Email", s."FirstName", s."IdNumber", s."IdType", s."LastName", s."Notes0", s."Phone", s."UpdatedAt0", s."UpdatedBy0", s."VipStatus", b0."Id", b0."BillId", b0."CreatedAt", b0."Description", b0."ItemType", b0."Quantity", b0."ServiceDate", b0."TotalPrice", b0."UnitPrice", b0."UpdatedAt"
+FROM (
+    SELECT b."Id", b."CreatedAt", b."CreatedBy", b."DiscountAmount", b."FinalAmount", b."GuestId", b."IsPaid", b."Notes", b."ReservationId", b."TaxAmount", b."TotalAmount", b."UpdatedAt", b."UpdatedBy", g."Id" AS "Id0", g."Address", g."City", g."Country", g."CreatedAt" AS "CreatedAt0", g."CreatedBy" AS "CreatedBy0", g."DateOfBirth", g."Email", g."FirstName", g."IdNumber", g."IdType", g."LastName", g."Notes" AS "Notes0", g."Phone", g."UpdatedAt" AS "UpdatedAt0", g."UpdatedBy" AS "UpdatedBy0", g."VipStatus"
+    FROM "Bills" AS b
+    INNER JOIN "Guests" AS g ON b."GuestId" = g."Id"
+    WHERE b."ReservationId" = @reservationId
+    LIMIT 1
+) AS s
+LEFT JOIN "BillItems" AS b0 ON s."Id" = b0."BillId"
+ORDER BY s."Id", s."Id0"

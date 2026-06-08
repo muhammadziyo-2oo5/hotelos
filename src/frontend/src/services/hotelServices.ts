@@ -143,6 +143,7 @@ export interface Reservation {
   preferredFloor?: number;
   preferElevatorAccess?: boolean;
   roomTypePreference?: number;
+  createdBy?: string;
 }
 
 export const reservationService = {

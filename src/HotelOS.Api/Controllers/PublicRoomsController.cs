@@ -73,6 +73,8 @@ public class PublicRoomsController : ControllerBase
                 r.GuestId,
                 r.RoomId,
                 RoomNumber = r.Room?.RoomNumber ?? "Pending Assignment",
+                GuestFullName = $"{guest.FirstName} {guest.LastName}",
+                RoomTypeName = r.Room?.RoomType?.Name ?? r.RoomType.ToString(),
                 CheckInDate = r.CheckInDate,
                 CheckOutDate = r.CheckOutDate,
                 ActualCheckIn = r.ActualCheckIn,

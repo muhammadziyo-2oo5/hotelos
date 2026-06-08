@@ -20,6 +20,7 @@ public record ReservationDto(
     int? PreferredFloor,
     bool? PreferElevatorAccess,
     RoomType PreferredRoomType,
+    string? CreatedBy,
     DateTime CreatedAt,
     DateTime UpdatedAt
 );

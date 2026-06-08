@@ -213,12 +213,12 @@ const Reservations: React.FC = () => {
                       <div className="font-semibold text-slate-200">{res.guestFullName}</div>
                       <div className="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
                         <User size={10} />
-                        <span>{res.numberOfGuests} Guest(s)</span>
+                        <span>{res.numberOfGuests} Guest(s) &bull; Booked by: <strong className="text-sky-400 font-mono">{res.createdBy || 'system'}</strong></span>
                       </div>
                     </td>
                     <td className="px-6 py-4">
                       <div className="font-semibold text-slate-350">
-                        {res.roomNumber ? `Suite ${res.roomNumber}` : 'Unassigned Room'}
+                        {res.roomNumber ? `Suite ${res.roomNumber}` : 'Unassigned'} ({['Single', 'Double', 'Deluxe', 'Suite', 'Accessible'][res.preferredRoomType ?? 0]})
                       </div>
                       <div className="text-[10px] text-slate-400 flex items-center gap-1 mt-0.5">
                         <Calendar size={10} />

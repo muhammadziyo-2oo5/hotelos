@@ -382,6 +382,7 @@ public class ReservationService : IReservationService
             res.PreferredFloor,
             res.PreferElevatorAccess,
             res.RoomType,
+            res.CreatedBy,
             res.CreatedAt,
             res.UpdatedAt
         );
