@@ -1,0 +1,169 @@
+name: HotelOS CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main, master ]
+
+env:
+  DOTNET_VERSION: '10.0.x'
+  NODE_VERSION: '20'
+  APP_DIR: /var/www/hotelos          # EC2 dagi deploy papkasi
+  SERVICE_NAME: hotelos              # systemd servis nomi
+
+jobs:
+  # ─────────────────────────────────────────
+  # 1. TEST
+  # ─────────────────────────────────────────
+  test:
+    name: Run tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET ${{ env.DOTNET_VERSION }}
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
+
+      - name: Restore dependencies
+        run: dotnet restore Programming/HotelOS.slnx
+
+      - name: Build solution
+        run: dotnet build Programming/HotelOS.slnx --no-restore -c Release
+
+      # Test loyihasi bo'lsa ishga tushadi, bo'lmasa skip bo'ladi
+      - name: Run .NET tests
+        run: |
+          if find . -name "*.Tests.csproj" -o -name "*Tests.csproj" | grep -q .; then
+            dotnet test Programming/HotelOS.slnx --no-build -c Release --verbosity normal
+          else
+            echo "Test loyihasi topilmadi, skip..."
+          fi
+
+  # ─────────────────────────────────────────
+  # 2. BUILD
+  # ─────────────────────────────────────────
+  build:
+    name: Build & Publish
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET ${{ env.DOTNET_VERSION }}
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
+
+      - name: Setup Node.js ${{ env.NODE_VERSION }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: Programming/src/frontend/package-lock.json
+
+      # ── Frontend build ──
+      - name: Install frontend dependencies
+        working-directory: Programming/src/frontend
+        run: npm ci
+
+      - name: Build frontend (Vite)
+        working-directory: Programming/src/frontend
+        run: npm run build
+        env:
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+
+      # Vite build natijasini API wwwroot ga ko'chirish
+      # (ASP.NET static files serv qilishi uchun)
+      - name: Copy frontend dist → API wwwroot
+        run: |
+          mkdir -p Programming/src/HotelOS.Api/wwwroot
+          cp -r Programming/src/frontend/dist/. Programming/src/HotelOS.Api/wwwroot/
+
+      # ── Backend build ──
+      - name: Publish .NET API
+        run: |
+          dotnet publish Programming/src/HotelOS.Api/HotelOS.Api.csproj \
+            -c Release \
+            -o ./app-publish \
+            --no-restore
+
+      # Artifact sifatida saqlash
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hotelos-app
+          path: ./app-publish
+          retention-days: 1
+
+  # ─────────────────────────────────────────
+  # 3. DEPLOY
+  # ─────────────────────────────────────────
+  deploy:
+    name: Deploy to EC2
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: hotelos-app
+          path: ./app-publish
+
+      # appsettings.json ni EC2 Secrets bilan almashtirish
+      - name: Generate production appsettings.json
+        run: |
+          cat > ./app-publish/appsettings.json << APPSETTINGS
+          {
+            "Logging": {
+              "LogLevel": {
+                "Default": "Warning",
+                "Microsoft.AspNetCore": "Warning"
+              }
+            },
+            "AllowedHosts": "*",
+            "ConnectionStrings": {
+              "DefaultConnection": "${{ secrets.DB_CONNECTION_STRING }}"
+            },
+            "Jwt": {
+              "Secret": "${{ secrets.JWT_SECRET }}",
+              "Issuer": "HotelOS",
+              "Audience": "HotelOS-Clients",
+              "ExpiryMinutes": "120"
+            }
+          }
+          APPSETTINGS
+
+      # Fayllarni EC2 ga yuborish
+      - name: Copy files to EC2
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          source: "./app-publish/*"
+          target: ${{ env.APP_DIR }}
+          strip_components: 1
+
+      # EC2 da servisni qayta ishga tushirish
+      - name: Restart service on EC2
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          script: |
+            # Ruxsatlarni to'g'rilash
+            sudo chown -R $USER:$USER ${{ env.APP_DIR }}
+            chmod +x ${{ env.APP_DIR }}/HotelOS.Api
+
+            # Servisni qayta ishga tushirish
+            sudo systemctl restart ${{ env.SERVICE_NAME }}
+            sleep 3
+
+            # Status tekshirish
+            sudo systemctl is-active --quiet ${{ env.SERVICE_NAME }} \
+              && echo "✅ Servis muvaffaqiyatli ishga tushdi" \
+              || (echo "❌ Servis ishga tushmadi!" && sudo journalctl -u ${{ env.SERVICE_NAME }} -n 30 && exit 1)

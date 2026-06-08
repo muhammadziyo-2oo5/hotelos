@@ -19,3 +19,10 @@ dist/
 *.ntvs*
 *.njsproj
 *.sln.docstates
+
+src/HotelOS.Api/bin/
+src/HotelOS.Api/obj/
+src/HotelOS.Api/publish/
+src/HotelOS.Api/Logs/
+src/frontend/node_modules/
+src/frontend/dist/
